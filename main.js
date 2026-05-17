@@ -22,13 +22,16 @@ document.addEventListener('DOMContentLoaded', () => {
 });
 
 // Interactive Header Effects
-const header = document.querySelector('header');
-window.addEventListener('scroll', () => {
-    if (window.scrollY > 50) {
-        header.classList.add('shadow-lg', 'bg-white');
-        header.classList.remove('shadow-sm', 'bg-white/95');
-    } else {
-        header.classList.add('shadow-sm', 'bg-white/95');
-        header.classList.remove('shadow-lg', 'bg-white');
-    }
+document.addEventListener('DOMContentLoaded', () => {
+    const header = document.querySelector('header');
+    if (!header) return;
+    window.addEventListener('scroll', () => {
+        if (window.scrollY > 50) {
+            header.classList.add('shadow-lg', 'bg-white');
+            header.classList.remove('shadow-sm', 'bg-white/95');
+        } else {
+            header.classList.add('shadow-sm', 'bg-white/95');
+            header.classList.remove('shadow-lg', 'bg-white');
+        }
+    });
 });

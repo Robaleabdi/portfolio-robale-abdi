@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en" class="scroll-smooth">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -23,16 +24,21 @@
         }
     </script>
     <!-- Google Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
     <!-- Custom CSS -->
     <link rel="stylesheet" href="style.css">
 </head>
-<body class="bg-slate-50 text-slate-600 font-sans antialiased overflow-x-hidden selection:bg-brand selection:text-white">
-    
+
+<body
+    class="bg-slate-50 text-slate-600 font-sans antialiased overflow-x-hidden selection:bg-brand selection:text-white">
+
     <!-- Standard Header Navigation -->
-    <header class="fixed top-0 left-0 right-0 z-[9999] bg-white/95 backdrop-blur-md border-b border-slate-200 shadow-sm transition-all">
+    <header
+        class="fixed top-0 left-0 right-0 z-[9999] bg-white/95 backdrop-blur-md border-b border-slate-200 shadow-sm transition-all">
         <div class="max-w-6xl mx-auto px-6 py-5 flex justify-between items-center">
-            <div class="font-black text-2xl text-slate-900 tracking-tighter hover:opacity-80 transition-opacity cursor-pointer" onclick="window.scrollTo(0,0)">
+            <div class="font-black text-2xl text-slate-900 tracking-tighter hover:opacity-80 transition-opacity cursor-pointer"
+                onclick="window.scrollTo(0,0)">
                 Robale<span class="text-brand">.</span>
             </div>
             <nav class="hidden md:block">
@@ -44,30 +50,41 @@
                     <li><a href="#contact" class="hover:text-brand transition-colors">Contact</a></li>
                 </ul>
             </nav>
-            <div id="mobile-menu-btn" class="md:hidden text-brand font-bold cursor-pointer text-sm uppercase tracking-widest" onclick="document.getElementById('mobile-nav').classList.toggle('hidden')">Menu</div>
+            <div id="mobile-menu-btn"
+                class="md:hidden text-brand font-bold cursor-pointer text-sm uppercase tracking-widest"
+                onclick="document.getElementById('mobile-nav').classList.toggle('hidden')">Menu</div>
         </div>
         <!-- Mobile Dropdown Menu -->
-        <div id="mobile-nav" class="hidden md:hidden bg-white border-t border-slate-100 shadow-xl px-6 py-6 absolute w-full left-0 top-full">
+        <div id="mobile-nav"
+            class="hidden md:hidden bg-white border-t border-slate-100 shadow-xl px-6 py-6 absolute w-full left-0 top-full">
             <ul class="flex flex-col space-y-5 text-[13px] uppercase tracking-widest font-bold text-slate-500">
-                <li><a href="#about" class="block hover:text-brand transition-colors" onclick="document.getElementById('mobile-nav').classList.add('hidden')">About</a></li>
-                <li><a href="#experience" class="block hover:text-brand transition-colors" onclick="document.getElementById('mobile-nav').classList.add('hidden')">Experience</a></li>
-                <li><a href="#education" class="block hover:text-brand transition-colors" onclick="document.getElementById('mobile-nav').classList.add('hidden')">Education</a></li>
-                <li><a href="#community" class="block hover:text-brand transition-colors" onclick="document.getElementById('mobile-nav').classList.add('hidden')">Impact</a></li>
-                <li><a href="#contact" class="block hover:text-brand transition-colors" onclick="document.getElementById('mobile-nav').classList.add('hidden')">Contact</a></li>
+                <li><a href="#about" class="block hover:text-brand transition-colors"
+                        onclick="document.getElementById('mobile-nav').classList.add('hidden')">About</a></li>
+                <li><a href="#experience" class="block hover:text-brand transition-colors"
+                        onclick="document.getElementById('mobile-nav').classList.add('hidden')">Experience</a></li>
+                <li><a href="#education" class="block hover:text-brand transition-colors"
+                        onclick="document.getElementById('mobile-nav').classList.add('hidden')">Education</a></li>
+                <li><a href="#community" class="block hover:text-brand transition-colors"
+                        onclick="document.getElementById('mobile-nav').classList.add('hidden')">Impact</a></li>
+                <li><a href="#contact" class="block hover:text-brand transition-colors"
+                        onclick="document.getElementById('mobile-nav').classList.add('hidden')">Contact</a></li>
             </ul>
         </div>
     </header>
 
     <main class="max-w-6xl mx-auto px-6 pt-32 pb-16 relative z-10">
-        
+
         <!-- Hero Section -->
-        <section id="hero" class="flex flex-col-reverse md:flex-row items-center justify-between gap-16 min-h-[70vh] fade-in mt-8">
+        <section id="hero"
+            class="flex flex-col-reverse md:flex-row items-center justify-between gap-16 min-h-[70vh] fade-in mt-8">
             <div class="flex-1 space-y-6">
                 <div class="flex flex-wrap gap-3 mb-4">
-                    <div class="inline-block px-4 py-1.5 rounded-full bg-blue-50 border border-blue-200 text-xs font-bold tracking-widest text-brand uppercase">
+                    <div
+                        class="inline-block px-4 py-1.5 rounded-full bg-blue-50 border border-blue-200 text-xs font-bold tracking-widest text-brand uppercase">
                         Social Entrepreneur • Marketing Strategy • Operations
                     </div>
-                    <a href="#contact" class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-emerald-50 border border-emerald-200 text-xs font-bold tracking-widest text-emerald-600 uppercase hover:bg-emerald-100 hover:scale-105 transition-all cursor-pointer">
+                    <a href="#contact"
+                        class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-emerald-50 border border-emerald-200 text-xs font-bold tracking-widest text-emerald-600 uppercase hover:bg-emerald-100 hover:scale-105 transition-all cursor-pointer">
                         <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
                         Available for Internship
                     </a>
@@ -79,20 +96,26 @@
                     Social Entrepreneur, Marketing Strategist & BBA Student.
                 </h2>
                 <p class="text-lg leading-relaxed text-slate-600 max-w-2xl pt-6">
-                    A dedicated social entrepreneur who has founded multiple initiatives and mastered the strategic side of business. Currently evolving PureLink Ethiopia into a traceable B2B SaaS, I am driven by the "Three Zeros" framework to create lasting impact in my community and the world.
+                    A dedicated social entrepreneur who has founded multiple initiatives and mastered the strategic side
+                    of business. Currently evolving PureLink Ethiopia into a traceable B2B SaaS, I am driven by the
+                    "Three Zeros" framework to create lasting impact in my community and the world.
                 </p>
                 <div class="pt-8 flex gap-4 font-semibold text-sm">
-                    <a href="#contact" class="px-8 py-4 rounded-full bg-brand text-white hover:bg-brandDark shadow-md hover:shadow-lg transition-all transform hover:-translate-y-0.5">
+                    <a href="#contact"
+                        class="px-8 py-4 rounded-full bg-brand text-white hover:bg-brandDark shadow-md hover:shadow-lg transition-all transform hover:-translate-y-0.5">
                         Get In Touch
                     </a>
-                    <a href="https://linkedin.com/in/robale-abdi-225434219" target="_blank" class="px-8 py-4 rounded-full bg-white border border-slate-300 text-slate-700 hover:border-brand hover:text-brand shadow-sm hover:shadow transition-all transform hover:-translate-y-0.5 flex items-center gap-2">
+                    <a href="https://linkedin.com/in/robale-abdi-225434219" target="_blank"
+                        class="px-8 py-4 rounded-full bg-white border border-slate-300 text-slate-700 hover:border-brand hover:text-brand shadow-sm hover:shadow transition-all transform hover:-translate-y-0.5 flex items-center gap-2">
                         LinkedIn
                     </a>
                 </div>
             </div>
             <div class="flex-1 flex justify-center md:justify-end">
                 <div class="relative w-64 h-64 md:w-96 md:h-96">
-                    <img src="profile.jpg" alt="Robale Abdi" class="w-full h-full object-cover rounded-full border-8 border-white shadow-xl" oncontextmenu="return false;" draggable="false">
+                    <img src="profile.jpg" alt="Robale Abdi"
+                        class="w-full h-full object-cover rounded-full border-8 border-white shadow-xl"
+                        oncontextmenu="return false;" draggable="false">
                 </div>
             </div>
         </section>
@@ -102,57 +125,86 @@
             <h3 class="text-3xl font-bold text-slate-900 mb-8 flex items-center gap-4">
                 <span class="w-8 h-1 bg-brand rounded-full"></span> Professional Summary
             </h3>
-            
+
             <div class="grid grid-cols-1 lg:grid-cols-2 gap-16">
                 <div class="clean-card p-10">
                     <p class="text-slate-600 text-[15px] leading-relaxed mb-4">
-                        I am a <strong>Social Entrepreneur</strong> and high-grade BBA Marketing student at Albukhary International University (graduating Dec 2026) who has mastered the strategy side of marketing. Having already <strong>founded 2 impactful clubs</strong> on campus, I am now fiercely focused on taking my agritech startup, <strong>PureLink Ethiopia</strong>, to the next level by evolving it into a traceable B2B SaaS model.
+                        I am a <strong>Social Entrepreneur</strong> and high-grade BBA Marketing student at Albukhary
+                        International University (graduating Dec 2026) who has mastered the strategy side of marketing.
+                        Having already <strong>founded 2 impactful clubs</strong> on campus, I am now fiercely focused
+                        on taking my agritech startup, <strong>PureLink Ethiopia</strong>, to the next level by evolving
+                        it into a traceable B2B SaaS model.
                     </p>
                     <p class="text-slate-600 text-[15px] leading-relaxed mb-4">
-                        Everything I do is deeply rooted in creating tangible change. My mission is aligned with the <strong>"Three Zeros" framework</strong>—Zero Poverty, Zero Unemployment, and Zero Net Carbon Emissions—to create profound, lasting impact in my community and the world. To achieve this, I leverage a unique blend of technical precision as a Certified ISO 22000:2018 Leader, and data-driven strategy as an ALX Certified Data Analyst.
+                        Everything I do is deeply rooted in creating tangible change. My mission is aligned with the
+                        <strong>"Three Zeros" framework</strong>—Zero Poverty, Zero Unemployment, and Zero Net Carbon
+                        Emissions—to create profound, lasting impact in my community and the world. To achieve this, I
+                        leverage a unique blend of technical precision as a Certified ISO 22000:2018 Leader, and
+                        data-driven strategy as an ALX Certified Data Analyst.
                     </p>
                     <p class="text-slate-600 text-[15px] leading-relaxed">
-                        My background spans leading international certification projects with Edao International Trading to publishing peer-reviewed social science research. Beyond the office, I am a dedicated leader, currently serving as Secretary and Male Hostels Head of the AIU Residence Council. I am passionate about applying innovation and high-level marketing frameworks to drive responsible enterprise development globally.
+                        My background spans leading international certification projects with Edao International Trading
+                        to publishing peer-reviewed social science research. Beyond the office, I am a dedicated leader,
+                        currently serving as Secretary and Male Hostels Head of the AIU Residence Council. I am
+                        passionate about applying innovation and high-level marketing frameworks to drive responsible
+                        enterprise development globally.
                     </p>
                 </div>
-                
+
                 <div>
                     <h4 class="text-xl font-bold text-slate-900 mb-6">Mastery & Competencies</h4>
                     <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
                         <div class="clean-card p-6 border-l-4 border-l-brand">
                             <h5 class="text-slate-900 font-bold mb-2">Marketing Strategy</h5>
-                            <p class="text-sm text-slate-600 leading-relaxed">Consumer Behavior, B2B SaaS Growth, Strategic Management, High-Level Planning</p>
+                            <p class="text-sm text-slate-600 leading-relaxed">Consumer Behavior, B2B SaaS Growth,
+                                Strategic Management, High-Level Planning</p>
                         </div>
                         <div class="clean-card p-6 border-l-4 border-l-slate-400">
                             <h5 class="text-slate-900 font-bold mb-2">Operations & Quality</h5>
-                            <p class="text-sm text-slate-600 leading-relaxed">Supply Chain, ISO 22000, HACCP, PDCA, Kaizen, Documentation Management</p>
+                            <p class="text-sm text-slate-600 leading-relaxed">Supply Chain, ISO 22000, HACCP, PDCA,
+                                Kaizen, Documentation Management</p>
                         </div>
                         <div class="clean-card p-6 border-l-4 border-l-brand">
                             <h5 class="text-slate-900 font-bold mb-2">Data Analytics</h5>
-                            <p class="text-sm text-slate-600 leading-relaxed">SQL, Python, Power BI, Advanced Excel, Consumer Data Interpretation</p>
+                            <p class="text-sm text-slate-600 leading-relaxed">SQL, Python, Power BI, Advanced Excel,
+                                Consumer Data Interpretation</p>
                         </div>
                         <div class="clean-card p-6 border-l-4 border-l-slate-400">
                             <h5 class="text-slate-900 font-bold mb-2">Executive Leadership</h5>
-                            <p class="text-sm text-slate-600 leading-relaxed">Cross-Cultural Collaboration, High-Stake Negotiations, Team Development</p>
+                            <p class="text-sm text-slate-600 leading-relaxed">Cross-Cultural Collaboration, High-Stake
+                                Negotiations, Team Development</p>
                         </div>
                     </div>
-                    
+
                     <h4 class="text-xl font-bold text-slate-900 mt-10 mb-5">Languages</h4>
                     <div class="flex flex-wrap gap-3">
-                        <div class="bg-white border border-slate-200 px-4 py-2 rounded-full shadow-sm text-sm hover:border-brand hover:shadow transition-all">
-                            <span class="font-bold text-slate-900">English</span> <span class="text-slate-300 mx-1.5">|</span> <span class="text-brand font-bold">Full Professional</span>
+                        <div
+                            class="bg-white border border-slate-200 px-4 py-2 rounded-full shadow-sm text-sm hover:border-brand hover:shadow transition-all">
+                            <span class="font-bold text-slate-900">English</span> <span
+                                class="text-slate-300 mx-1.5">|</span> <span class="text-brand font-bold">Full
+                                Professional</span>
                         </div>
-                        <div class="bg-white border border-slate-200 px-4 py-2 rounded-full shadow-sm text-sm hover:border-brand hover:shadow transition-all">
-                            <span class="font-bold text-slate-900">Amharic</span> <span class="text-slate-300 mx-1.5">|</span> <span class="text-brand font-bold">Native</span>
+                        <div
+                            class="bg-white border border-slate-200 px-4 py-2 rounded-full shadow-sm text-sm hover:border-brand hover:shadow transition-all">
+                            <span class="font-bold text-slate-900">Amharic</span> <span
+                                class="text-slate-300 mx-1.5">|</span> <span class="text-brand font-bold">Native</span>
                         </div>
-                        <div class="bg-white border border-slate-200 px-4 py-2 rounded-full shadow-sm text-sm hover:border-brand hover:shadow transition-all">
-                            <span class="font-bold text-slate-900">Oromo</span> <span class="text-slate-300 mx-1.5">|</span> <span class="text-brand font-bold">Native</span>
+                        <div
+                            class="bg-white border border-slate-200 px-4 py-2 rounded-full shadow-sm text-sm hover:border-brand hover:shadow transition-all">
+                            <span class="font-bold text-slate-900">Oromo</span> <span
+                                class="text-slate-300 mx-1.5">|</span> <span class="text-brand font-bold">Native</span>
                         </div>
-                        <div class="bg-white border border-slate-200 px-4 py-2 rounded-full shadow-sm text-sm hover:border-brand hover:shadow transition-all">
-                            <span class="font-bold text-slate-900">Arabic</span> <span class="text-slate-300 mx-1.5">|</span> <span class="text-slate-500 font-semibold">Elementary</span>
+                        <div
+                            class="bg-white border border-slate-200 px-4 py-2 rounded-full shadow-sm text-sm hover:border-brand hover:shadow transition-all">
+                            <span class="font-bold text-slate-900">Arabic</span> <span
+                                class="text-slate-300 mx-1.5">|</span> <span
+                                class="text-slate-500 font-semibold">Elementary</span>
                         </div>
-                        <div class="bg-white border border-slate-200 px-4 py-2 rounded-full shadow-sm text-sm hover:border-brand hover:shadow transition-all">
-                            <span class="font-bold text-slate-900">Tigrinya</span> <span class="text-slate-300 mx-1.5">|</span> <span class="text-slate-500 font-semibold">Elementary</span>
+                        <div
+                            class="bg-white border border-slate-200 px-4 py-2 rounded-full shadow-sm text-sm hover:border-brand hover:shadow transition-all">
+                            <span class="font-bold text-slate-900">Tigrinya</span> <span
+                                class="text-slate-300 mx-1.5">|</span> <span
+                                class="text-slate-500 font-semibold">Elementary</span>
                         </div>
                     </div>
                 </div>
@@ -166,23 +218,28 @@
             </h3>
 
             <div class="space-y-10 border-l-2 border-slate-200 pl-8 relative ml-4">
-                
+
                 <!-- Exp 1: PureLink Ethiopia -->
                 <div class="relative group">
-                    <div class="absolute -left-[41px] top-6 w-4 h-4 rounded-full bg-white border-4 border-brand transition-all duration-300 group-hover:scale-125 group-hover:bg-brand"></div>
+                    <div
+                        class="absolute -left-[41px] top-6 w-4 h-4 rounded-full bg-white border-4 border-brand transition-all duration-300 group-hover:scale-125 group-hover:bg-brand">
+                    </div>
                     <div class="clean-card p-8">
                         <div class="flex flex-col md:flex-row md:justify-between md:items-start mb-4">
                             <div>
                                 <h4 class="text-2xl font-bold text-slate-900">Founder & Operations Coordinator</h4>
-                                <div class="text-slate-600 font-semibold mt-1">PureLink Ethiopia <span class="text-slate-400 text-sm ml-2">| Kuala Lumpur, Malaysia</span></div>
+                                <div class="text-slate-600 font-semibold mt-1">PureLink Ethiopia <span
+                                        class="text-slate-400 text-sm ml-2">| Kuala Lumpur, Malaysia</span></div>
                             </div>
                             <div class="text-brand text-sm font-bold mt-2 md:mt-0 text-right">
                                 April 2026 - Present
                             </div>
                         </div>
                         <ul class="list-disc list-inside text-slate-600 leading-relaxed space-y-2">
-                            <li>Supporting operational planning and workflow coordination for a traceable agricultural trade initiative.</li>
-                            <li>Managing documentation processes, stakeholder communication, and operational support activities.</li>
+                            <li>Supporting operational planning and workflow coordination for a traceable agricultural
+                                trade initiative.</li>
+                            <li>Managing documentation processes, stakeholder communication, and operational support
+                                activities.</li>
                             <li>Participating in business development and supply chain coordination initiatives.</li>
                         </ul>
                     </div>
@@ -190,37 +247,58 @@
 
                 <!-- Exp 2: ARC -->
                 <div class="relative group">
-                    <div class="absolute -left-[41px] top-6 w-4 h-4 rounded-full bg-white border-4 border-brand transition-all duration-300 group-hover:scale-125 group-hover:bg-brand"></div>
+                    <div
+                        class="absolute -left-[41px] top-6 w-4 h-4 rounded-full bg-white border-4 border-brand transition-all duration-300 group-hover:scale-125 group-hover:bg-brand">
+                    </div>
                     <div class="clean-card p-8">
                         <div class="flex flex-col md:flex-row md:justify-between md:items-start mb-4">
                             <div>
                                 <h4 class="text-2xl font-bold text-slate-900">Secretary and Male Hostels Head</h4>
-                                <div class="text-slate-600 font-semibold mt-1">Albukhary Residence Council (ARC) <span class="text-slate-400 text-sm ml-2">| Alor Setar, Malaysia</span></div>
+                                <div class="text-slate-600 font-semibold mt-1">Albukhary Residence Council (ARC) <span
+                                        class="text-slate-400 text-sm ml-2">| Alor Setar, Malaysia</span></div>
                             </div>
                             <div class="text-brand text-sm font-bold mt-2 md:mt-0 text-right">
                                 May 2025 - Present
                             </div>
                         </div>
                         <ul class="list-disc list-inside text-slate-600 leading-relaxed space-y-3">
-                            <li><strong>Scale & Impact:</strong> Serve as an executive leader in the largest student leadership council on campus, successfully assisting over 1,000 students from initial arrival and orientation through their entire residence experience.</li>
-                            <li><strong>Crisis Management & Support:</strong> Architected a robust 24/7 leadership response system to rapidly resolve student issues and ensure continuous operational support across the male hostels.</li>
-                            <li><strong>Administrative Leadership:</strong> Managed official documentation, high-level meeting records, and critical administrative communication between the council, student body, and university administration.</li>
+                            <li><strong>Scale & Impact:</strong> Serve as an executive leader in the largest student
+                                leadership council on campus, successfully assisting over 1,000 students from initial
+                                arrival and orientation through their entire residence experience.</li>
+                            <li><strong>Crisis Management & Support:</strong> Architected a robust 24/7 leadership
+                                response system to rapidly resolve student issues and ensure continuous operational
+                                support across the male hostels.</li>
+                            <li><strong>Administrative Leadership:</strong> Managed official documentation, high-level
+                                meeting records, and critical administrative communication between the council, student
+                                body, and university administration.</li>
                         </ul>
-                        
+
                         <div class="mt-8 border-t border-slate-100 pt-6">
                             <h5 class="text-sm text-slate-500 font-bold mb-4 uppercase tracking-wider">ARC Gallery</h5>
                             <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
-                                <div class="block relative img-container overflow-hidden rounded-xl group/img h-56 shadow-sm bg-slate-100">
-                                    <img src="arc-3.jpg" alt="ARC Oath Taking Day" class="w-full h-full object-contain transition-transform duration-700 transform group-hover/img:scale-[1.02]" oncontextmenu="return false;" draggable="false">
+                                <div
+                                    class="block relative img-container overflow-hidden rounded-xl group/img h-56 shadow-sm bg-slate-100">
+                                    <img src="arc-3.jpg" alt="ARC Oath Taking Day"
+                                        class="w-full h-full object-contain transition-transform duration-700 transform group-hover/img:scale-[1.02]"
+                                        oncontextmenu="return false;" draggable="false">
                                 </div>
-                                <div class="block relative img-container overflow-hidden rounded-xl group/img h-56 shadow-sm bg-slate-100">
-                                    <img src="mini-wow.jpg" alt="Mini WOW Orientation" class="w-full h-full object-contain transition-transform duration-700 transform group-hover/img:scale-[1.02]" oncontextmenu="return false;" draggable="false">
+                                <div
+                                    class="block relative img-container overflow-hidden rounded-xl group/img h-56 shadow-sm bg-slate-100">
+                                    <img src="mini-wow.jpg" alt="Mini WOW Orientation"
+                                        class="w-full h-full object-contain transition-transform duration-700 transform group-hover/img:scale-[1.02]"
+                                        oncontextmenu="return false;" draggable="false">
                                 </div>
-                                <div class="block relative img-container overflow-hidden rounded-xl group/img h-56 shadow-sm bg-slate-100">
-                                    <img src="arc-1.jpg" alt="ARC Secretary" class="w-full h-full object-contain transition-transform duration-700 transform group-hover/img:scale-[1.02]" oncontextmenu="return false;" draggable="false">
+                                <div
+                                    class="block relative img-container overflow-hidden rounded-xl group/img h-56 shadow-sm bg-slate-100">
+                                    <img src="arc-1.jpg" alt="ARC Secretary"
+                                        class="w-full h-full object-contain transition-transform duration-700 transform group-hover/img:scale-[1.02]"
+                                        oncontextmenu="return false;" draggable="false">
                                 </div>
-                                <div class="block relative img-container overflow-hidden rounded-xl group/img h-56 shadow-sm bg-slate-100">
-                                    <img src="arc-2.jpg" alt="Oath Taking Ceremony" class="w-full h-full object-contain transition-transform duration-700 transform group-hover/img:scale-[1.02]" oncontextmenu="return false;" draggable="false">
+                                <div
+                                    class="block relative img-container overflow-hidden rounded-xl group/img h-56 shadow-sm bg-slate-100">
+                                    <img src="arc-2.jpg" alt="Oath Taking Ceremony"
+                                        class="w-full h-full object-contain transition-transform duration-700 transform group-hover/img:scale-[1.02]"
+                                        oncontextmenu="return false;" draggable="false">
                                 </div>
                             </div>
                         </div>
@@ -229,57 +307,104 @@
 
                 <!-- Exp 3: Edao -->
                 <div class="relative group">
-                    <div class="absolute -left-[41px] top-6 w-4 h-4 rounded-full bg-white border-4 border-brand transition-all duration-300 group-hover:scale-125 group-hover:bg-brand"></div>
+                    <div
+                        class="absolute -left-[41px] top-6 w-4 h-4 rounded-full bg-white border-4 border-brand transition-all duration-300 group-hover:scale-125 group-hover:bg-brand">
+                    </div>
                     <div class="clean-card p-8">
                         <div class="flex flex-col md:flex-row md:justify-between md:items-start mb-4">
                             <div>
-                                <h4 class="text-2xl font-bold text-slate-900">Internal Head Auditor & Standards Officer</h4>
-                                <div class="text-slate-600 font-semibold mt-1">Edao International Trading <span class="text-slate-400 text-sm ml-2">| Adama, Ethiopia</span></div>
+                                <h4 class="text-2xl font-bold text-slate-900">Internal Head Auditor & Standards Officer
+                                </h4>
+                                <div class="text-slate-600 font-semibold mt-1">Edao International Trading <span
+                                        class="text-slate-400 text-sm ml-2">| Adama, Ethiopia</span></div>
                             </div>
                             <div class="text-brand text-sm font-bold mt-2 md:mt-0 text-right">
                                 April 2022 - Oct 2023
                             </div>
                         </div>
                         <ul class="list-disc list-inside text-slate-600 leading-relaxed space-y-3">
-                            <li><strong>CBI Ethiopia Spices Programme:</strong> Collaborated in a high-level initiative with the Centre for the Promotion of Imports (CBI) to develop sustainable export businesses for 10 Ethiopian spice companies, engaging in technical workshops on EU food safety regulations to prepare indigenous products for the European market.</li>
-                            <li><strong>Internal Auditing Leadership:</strong> Served as the Internal Head Auditor for both ISO 22000 and EcoCert Organic Certification. Collaborated directly with international auditors from Turkey and Egypt to successfully certify Edao's operations and ensure strict adherence to global compliance standards.</li>
-                            <li><strong>Certification Renewal & Strategy:</strong> Spearheaded the complex transition of food safety management systems from ISO 22000:2005 to ISO 22000:2018 and HACCP standards.</li>
-                            <li><strong>Supply Chain Implementation:</strong> Directed end-to-end implementation of the standard across the entire "farm-to-fork" supply chain, ensuring strict compliance across all stakeholders.</li>
-                            <li><strong>Operational Excellence:</strong> Leveraged advanced strategic planning mechanisms—including the PDCA cycle, Kaizen methodologies, and OSH guidelines—to establish a robust framework.</li>
-                            <li><strong>Risk Analysis:</strong> Successfully executed the 10-clause structure of ISO 22000:2018, conducting comprehensive risk analysis to guarantee safe, high-quality food.</li>
-                            <li><strong>Industry Representation:</strong> Served as a Key Panelist at a high-level industry forum, sharing insights on the ILO SCORE program and sustainable practices alongside top industry leaders.</li>
+                            <li><strong>CBI Ethiopia Spices Programme:</strong> Collaborated in a high-level initiative
+                                with the Centre for the Promotion of Imports (CBI) to develop sustainable export
+                                businesses for 10 Ethiopian spice companies, engaging in technical workshops on EU food
+                                safety regulations to prepare indigenous products for the European market.</li>
+                            <li><strong>Internal Auditing Leadership:</strong> Served as the Internal Head Auditor for
+                                both ISO 22000 and EcoCert Organic Certification. Collaborated directly with
+                                international auditors from Turkey and Egypt to successfully certify Edao's operations
+                                and ensure strict adherence to global compliance standards.</li>
+                            <li><strong>Certification Renewal & Strategy:</strong> Spearheaded the complex transition of
+                                food safety management systems from ISO 22000:2005 to ISO 22000:2018 and HACCP
+                                standards.</li>
+                            <li><strong>Supply Chain Implementation:</strong> Directed end-to-end implementation of the
+                                standard across the entire "farm-to-fork" supply chain, ensuring strict compliance
+                                across all stakeholders.</li>
+                            <li><strong>Operational Excellence:</strong> Leveraged advanced strategic planning
+                                mechanisms—including the PDCA cycle, Kaizen methodologies, and OSH guidelines—to
+                                establish a robust framework.</li>
+                            <li><strong>Risk Analysis:</strong> Successfully executed the 10-clause structure of ISO
+                                22000:2018, conducting comprehensive risk analysis to guarantee safe, high-quality food.
+                            </li>
+                            <li><strong>Industry Representation:</strong> Served as a Key Panelist at a high-level
+                                industry forum, sharing insights on the ILO SCORE program and sustainable practices
+                                alongside top industry leaders.</li>
                         </ul>
 
                         <div class="mt-8 border-t border-slate-100 pt-6">
-                            <h5 class="text-sm text-slate-500 font-bold mb-4 uppercase tracking-wider">Strategic Presentations</h5>
+                            <h5 class="text-sm text-slate-500 font-bold mb-4 uppercase tracking-wider">Strategic
+                                Presentations</h5>
                             <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-4">
-                                <div class="block relative img-container overflow-hidden rounded-xl group/img aspect-[16/9] shadow-sm">
-                                    <img src="panelist.jpg" alt="Industry Forum Panelist" class="w-full h-full object-cover transition-transform duration-700 transform group-hover/img:scale-[1.03]" oncontextmenu="return false;" draggable="false">
-                                    <div class="absolute inset-0 bg-gradient-to-t from-slate-900/80 via-transparent to-transparent opacity-0 group-hover/img:opacity-100 transition-opacity duration-300"></div>
+                                <div
+                                    class="block relative img-container overflow-hidden rounded-xl group/img aspect-[16/9] shadow-sm">
+                                    <img src="panelist.jpg" alt="Industry Forum Panelist"
+                                        class="w-full h-full object-cover transition-transform duration-700 transform group-hover/img:scale-[1.03]"
+                                        oncontextmenu="return false;" draggable="false">
+                                    <div
+                                        class="absolute inset-0 bg-gradient-to-t from-slate-900/80 via-transparent to-transparent opacity-0 group-hover/img:opacity-100 transition-opacity duration-300">
+                                    </div>
                                     <div class="absolute bottom-0 left-0 right-0 p-6">
-                                        <p class="text-white font-bold text-lg translate-y-4 opacity-0 group-hover/img:translate-y-0 group-hover/img:opacity-100 transition-all duration-300">Key Panelist - ILO SCORE</p>
+                                        <p
+                                            class="text-white font-bold text-lg translate-y-4 opacity-0 group-hover/img:translate-y-0 group-hover/img:opacity-100 transition-all duration-300">
+                                            Key Panelist - ILO SCORE</p>
                                     </div>
                                 </div>
-                                <div class="block relative img-container overflow-hidden rounded-xl group/img aspect-[16/9] shadow-sm">
-                                    <img src="cbi.jpg" alt="CBI Programme" class="w-full h-full object-cover transition-transform duration-700 transform group-hover/img:scale-[1.03]" oncontextmenu="return false;" draggable="false">
-                                    <div class="absolute inset-0 bg-gradient-to-t from-slate-900/80 via-transparent to-transparent opacity-0 group-hover/img:opacity-100 transition-opacity duration-300"></div>
+                                <div
+                                    class="block relative img-container overflow-hidden rounded-xl group/img aspect-[16/9] shadow-sm">
+                                    <img src="cbi.jpg" alt="CBI Programme"
+                                        class="w-full h-full object-cover transition-transform duration-700 transform group-hover/img:scale-[1.03]"
+                                        oncontextmenu="return false;" draggable="false">
+                                    <div
+                                        class="absolute inset-0 bg-gradient-to-t from-slate-900/80 via-transparent to-transparent opacity-0 group-hover/img:opacity-100 transition-opacity duration-300">
+                                    </div>
                                     <div class="absolute bottom-0 left-0 right-0 p-6">
-                                        <p class="text-white font-bold text-lg translate-y-4 opacity-0 group-hover/img:translate-y-0 group-hover/img:opacity-100 transition-all duration-300">CBI Ethiopia Spices Programme</p>
+                                        <p
+                                            class="text-white font-bold text-lg translate-y-4 opacity-0 group-hover/img:translate-y-0 group-hover/img:opacity-100 transition-all duration-300">
+                                            CBI Ethiopia Spices Programme</p>
                                     </div>
                                 </div>
                             </div>
                             <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
-                                <div class="block relative img-container overflow-hidden rounded-xl group/img aspect-[4/3] shadow-sm">
-                                    <img src="iso-cert.jpg" alt="ISO Certificate" class="w-full h-full object-cover transition-transform duration-700 transform group-hover/img:scale-110" oncontextmenu="return false;" draggable="false">
+                                <div
+                                    class="block relative img-container overflow-hidden rounded-xl group/img aspect-[4/3] shadow-sm">
+                                    <img src="iso-cert.jpg" alt="ISO Certificate"
+                                        class="w-full h-full object-cover transition-transform duration-700 transform group-hover/img:scale-110"
+                                        oncontextmenu="return false;" draggable="false">
                                 </div>
-                                <div class="block relative img-container overflow-hidden rounded-xl group/img aspect-[4/3] shadow-sm">
-                                    <img src="edao-1.jpg" alt="Briefing" class="w-full h-full object-cover transition-transform duration-700 transform group-hover/img:scale-110" oncontextmenu="return false;" draggable="false">
+                                <div
+                                    class="block relative img-container overflow-hidden rounded-xl group/img aspect-[4/3] shadow-sm">
+                                    <img src="edao-1.jpg" alt="Briefing"
+                                        class="w-full h-full object-cover transition-transform duration-700 transform group-hover/img:scale-110"
+                                        oncontextmenu="return false;" draggable="false">
                                 </div>
-                                <div class="block relative img-container overflow-hidden rounded-xl group/img aspect-[4/3] shadow-sm">
-                                    <img src="edao-3.jpg" alt="Presenting" class="w-full h-full object-cover transition-transform duration-700 transform group-hover/img:scale-110" oncontextmenu="return false;" draggable="false">
+                                <div
+                                    class="block relative img-container overflow-hidden rounded-xl group/img aspect-[4/3] shadow-sm">
+                                    <img src="edao-3.jpg" alt="Presenting"
+                                        class="w-full h-full object-cover transition-transform duration-700 transform group-hover/img:scale-110"
+                                        oncontextmenu="return false;" draggable="false">
                                 </div>
-                                <div class="block relative img-container overflow-hidden rounded-xl group/img aspect-[4/3] shadow-sm">
-                                    <img src="edao-2.jpg" alt="Office" class="w-full h-full object-cover transition-transform duration-700 transform group-hover/img:scale-110" oncontextmenu="return false;" draggable="false">
+                                <div
+                                    class="block relative img-container overflow-hidden rounded-xl group/img aspect-[4/3] shadow-sm">
+                                    <img src="edao-2.jpg" alt="Office"
+                                        class="w-full h-full object-cover transition-transform duration-700 transform group-hover/img:scale-110"
+                                        oncontextmenu="return false;" draggable="false">
                                 </div>
                             </div>
                         </div>
@@ -288,19 +413,23 @@
 
                 <!-- Exp 4: Dyninno -->
                 <div class="relative group">
-                    <div class="absolute -left-[41px] top-6 w-4 h-4 rounded-full bg-white border-4 border-brand transition-all duration-300 group-hover:scale-125 group-hover:bg-brand"></div>
+                    <div
+                        class="absolute -left-[41px] top-6 w-4 h-4 rounded-full bg-white border-4 border-brand transition-all duration-300 group-hover:scale-125 group-hover:bg-brand">
+                    </div>
                     <div class="clean-card p-8">
                         <div class="flex flex-col md:flex-row md:justify-between md:items-start mb-4">
                             <div>
                                 <h4 class="text-2xl font-bold text-slate-900">Independent Travel Manager</h4>
-                                <div class="text-slate-600 font-semibold mt-1">Dyninno Group <span class="text-slate-400 text-sm ml-2">| Remote</span></div>
+                                <div class="text-slate-600 font-semibold mt-1">Dyninno Group <span
+                                        class="text-slate-400 text-sm ml-2">| Remote</span></div>
                             </div>
                             <div class="text-brand text-sm font-bold mt-2 md:mt-0 text-right">
                                 Sep 2025 - Jan 2026
                             </div>
                         </div>
                         <ul class="list-disc list-inside text-slate-600 leading-relaxed space-y-2">
-                            <li>Handled customer travel coordination, itinerary planning, and booking support for international clients.</li>
+                            <li>Handled customer travel coordination, itinerary planning, and booking support for
+                                international clients.</li>
                             <li>Managed communication and scheduling activities in fast-paced service environments.</li>
                         </ul>
                     </div>
@@ -314,20 +443,23 @@
             <h3 class="text-3xl font-bold text-slate-900 mb-8 flex items-center gap-4">
                 <span class="w-8 h-1 bg-brand rounded-full"></span> Campus Leadership
             </h3>
-            
+
             <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
                 <div class="clean-card p-8 border-t-4 border-t-brand">
                     <h4 class="text-xl font-bold text-slate-900 mb-1">Co-Founder & Vice President</h4>
-                    <p class="text-brand text-sm font-semibold mb-4">AIU Mushroom & Water Spinach Club <span class="text-slate-400 text-xs ml-2">Jan 2024 - Mar 2025</span></p>
+                    <p class="text-brand text-sm font-semibold mb-4">AIU Mushroom & Water Spinach Club <span
+                            class="text-slate-400 text-xs ml-2">Jan 2024 - Mar 2025</span></p>
                     <ul class="list-disc list-inside text-slate-600 text-sm leading-relaxed space-y-2">
-                        <li>Supported operational coordination and sustainability activities for a student-led agriculture initiative.</li>
+                        <li>Supported operational coordination and sustainability activities for a student-led
+                            agriculture initiative.</li>
                         <li>Participated in planning, teamwork, and community engagement activities.</li>
                     </ul>
                 </div>
-                
+
                 <div class="clean-card p-8 border-t-4 border-t-slate-400">
                     <h4 class="text-xl font-bold text-slate-900 mb-1">Marketing Head</h4>
-                    <p class="text-slate-600 text-sm font-semibold mb-4">Green Cycle AIU <span class="text-slate-400 text-xs ml-2">Jul 2025 - Present</span></p>
+                    <p class="text-slate-600 text-sm font-semibold mb-4">Green Cycle AIU <span
+                            class="text-slate-400 text-xs ml-2">Jul 2025 - Present</span></p>
                     <ul class="list-disc list-inside text-slate-600 text-sm leading-relaxed space-y-2">
                         <li>Led outreach and engagement activities for sustainability-focused campus initiatives.</li>
                     </ul>
@@ -346,22 +478,36 @@
                     <div class="space-y-6">
                         <div class="clean-card p-8">
                             <div class="flex flex-col md:flex-row md:justify-between md:items-start mb-2 gap-2">
-                                <h4 class="text-xl font-bold text-slate-900">Bachelor of Business Administration (Hons.) in Marketing</h4>
-                                <span class="bg-blue-100 text-brand text-[10px] px-3 py-1.5 rounded-full uppercase tracking-wider font-bold whitespace-nowrap">Dean's List Honoree</span>
+                                <h4 class="text-xl font-bold text-slate-900">Bachelor of Business Administration (Hons.)
+                                    in Marketing</h4>
+                                <span
+                                    class="bg-blue-100 text-brand text-[10px] px-3 py-1.5 rounded-full uppercase tracking-wider font-bold whitespace-nowrap">Dean's
+                                    List Honoree</span>
                             </div>
-                            <p class="text-slate-600 text-sm font-semibold mb-4">Albukhary International University (AIU) <span class="text-slate-400 text-xs ml-2">Expected Dec 2026</span></p>
-                            <p class="text-slate-600 text-sm leading-relaxed mb-4"><strong>Relevant Coursework:</strong> Operations Management, Business Analytics, Consumer Behaviour, Strategic Management.</p>
-                            <p class="text-slate-600 text-sm leading-relaxed mb-6">Consistently recognized for outstanding academic performance, achieving multiple Dean's List awards while actively leading campus organizations.</p>
-                            
-                            <h5 class="text-sm text-slate-500 font-bold mb-4 uppercase tracking-wider">Academic Honors</h5>
-                            <div class="block relative img-container overflow-hidden rounded-xl group/img shadow-sm max-w-sm h-72 bg-slate-100 flex items-center justify-center p-2">
-                                <img src="dean-list-2.jpg" alt="Dean's List Award" class="max-w-full max-h-full object-contain transition-transform duration-700 transform group-hover/img:scale-[1.03]" oncontextmenu="return false;" draggable="false">
+                            <p class="text-slate-600 text-sm font-semibold mb-4">Albukhary International University
+                                (AIU) <span class="text-slate-400 text-xs ml-2">Expected Dec 2026</span></p>
+                            <p class="text-slate-600 text-sm leading-relaxed mb-4"><strong>Relevant Coursework:</strong>
+                                Operations Management, Business Analytics, Consumer Behaviour, Strategic Management.</p>
+                            <p class="text-slate-600 text-sm leading-relaxed mb-6">Consistently recognized for
+                                outstanding academic performance, achieving multiple Dean's List awards while actively
+                                leading campus organizations.</p>
+
+                            <h5 class="text-sm text-slate-500 font-bold mb-4 uppercase tracking-wider">Academic Honors
+                            </h5>
+                            <div
+                                class="block relative img-container overflow-hidden rounded-xl group/img shadow-sm max-w-sm h-72 bg-slate-100 flex items-center justify-center p-2">
+                                <img src="dean-list-2.jpg" alt="Dean's List Award"
+                                    class="max-w-full max-h-full object-contain transition-transform duration-700 transform group-hover/img:scale-[1.03]"
+                                    oncontextmenu="return false;" draggable="false">
                             </div>
                         </div>
                         <div class="clean-card p-8">
-                            <h4 class="text-xl font-bold text-slate-900 mb-1">Bachelor of Marketing Management (Freshman Course)</h4>
-                            <p class="text-slate-600 text-sm font-semibold mb-4">Unity University, Ethiopia <span class="text-slate-400 text-xs ml-2">Apr 2022 – Mar 2023</span></p>
-                            <p class="text-slate-600 text-sm leading-relaxed"><strong>Skills Acquired:</strong> Psychology, Critical Thinking, and foundational business methodologies.</p>
+                            <h4 class="text-xl font-bold text-slate-900 mb-1">Bachelor of Marketing Management (Freshman
+                                Course)</h4>
+                            <p class="text-slate-600 text-sm font-semibold mb-4">Unity University, Ethiopia <span
+                                    class="text-slate-400 text-xs ml-2">Apr 2022 – Mar 2023</span></p>
+                            <p class="text-slate-600 text-sm leading-relaxed"><strong>Skills Acquired:</strong>
+                                Psychology, Critical Thinking, and foundational business methodologies.</p>
                         </div>
                     </div>
                 </div>
@@ -375,15 +521,17 @@
                         <div class="clean-card p-6 border-l-4 border-l-brand">
                             <h4 class="font-bold text-slate-900">ALX Data Analytics Program</h4>
                             <p class="text-brand text-xs font-bold mb-2">Completed 2025</p>
-                            <p class="text-slate-600 text-sm">Hands-on training in Microsoft Excel, SQL, Power BI, reporting, and real-world analytical problem-solving projects.</p>
+                            <p class="text-slate-600 text-sm">Hands-on training in Microsoft Excel, SQL, Power BI,
+                                reporting, and real-world analytical problem-solving projects.</p>
                         </div>
                         <div class="clean-card p-6 border-l-4 border-l-slate-400">
                             <h4 class="font-bold text-slate-900">ISO 22000:2018 & HACCP Certification</h4>
                             <p class="text-slate-500 text-xs font-bold mb-2">Completed 2023</p>
-                            <p class="text-slate-600 text-sm">Training in operational quality standards, compliance procedures, and food safety management systems.</p>
+                            <p class="text-slate-600 text-sm">Training in operational quality standards, compliance
+                                procedures, and food safety management systems.</p>
                         </div>
                     </div>
-                    
+
                     <h3 class="text-3xl font-bold text-slate-900 mt-12 mb-8 flex items-center gap-4">
                         <span class="w-8 h-1 bg-brand rounded-full"></span> Research Strategy
                     </h3>
@@ -391,23 +539,37 @@
                         <!-- Published -->
                         <div class="clean-card p-6 border-l-4 border-l-brand">
                             <div class="flex justify-between items-start mb-2 gap-4">
-                                <h4 class="font-bold text-slate-900 leading-tight text-sm">AI Chatbots and Consumer Behaviour</h4>
-                                <span class="bg-blue-50 border border-blue-200 text-brand text-[10px] px-2 py-1 rounded-full uppercase tracking-wider font-bold whitespace-nowrap">Published</span>
+                                <h4 class="font-bold text-slate-900 leading-tight text-sm">AI Chatbots and Consumer
+                                    Behaviour</h4>
+                                <span
+                                    class="bg-blue-50 border border-blue-200 text-brand text-[10px] px-2 py-1 rounded-full uppercase tracking-wider font-bold whitespace-nowrap">Published</span>
                             </div>
-                            <p class="text-slate-600 text-xs mb-3 leading-relaxed">Peer-reviewed research published in the International Journal of Research and Innovation (IJRISS), strengthening analytical and reporting skills.</p>
-                            <a href="https://dx.doi.org/10.47772/IJRISS.2026.1014MG0068" target="_blank" class="text-brand text-xs font-semibold hover:text-brandDark transition-colors flex items-center gap-1">
-                                <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+                            <p class="text-slate-600 text-xs mb-3 leading-relaxed">Peer-reviewed research published in
+                                the International Journal of Research and Innovation (IJRISS), strengthening analytical
+                                and reporting skills.</p>
+                            <a href="https://dx.doi.org/10.47772/IJRISS.2026.1014MG0068" target="_blank"
+                                class="text-brand text-xs font-semibold hover:text-brandDark transition-colors flex items-center gap-1">
+                                <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+                                </svg>
                                 DOI: 10.47772/IJRISS.2026.1014MG0068
                             </a>
                         </div>
-                        
+
                         <!-- Ongoing 1 -->
                         <div class="clean-card p-6 border-l-4 border-l-slate-400">
                             <div class="flex justify-between items-start mb-2 gap-4">
-                                <h4 class="font-bold text-slate-900 leading-tight text-sm">Gamified learning in higher education</h4>
-                                <span class="bg-slate-100 border border-slate-200 text-slate-600 text-[10px] px-2 py-1 rounded-full uppercase tracking-wider font-bold whitespace-nowrap">Under Review</span>
+                                <h4 class="font-bold text-slate-900 leading-tight text-sm">Gamified learning in higher
+                                    education</h4>
+                                <span
+                                    class="bg-slate-100 border border-slate-200 text-slate-600 text-[10px] px-2 py-1 rounded-full uppercase tracking-wider font-bold whitespace-nowrap">Under
+                                    Review</span>
                             </div>
-                            <p class="text-slate-600 text-xs leading-relaxed">Research exploring associations with student motivation and perceived academic performance. <br><span class="text-brand font-semibold mt-1 inline-block">Submitted to Emerald Publishing</span></p>
+                            <p class="text-slate-600 text-xs leading-relaxed">Research exploring associations with
+                                student motivation and perceived academic performance. <br><span
+                                    class="text-brand font-semibold mt-1 inline-block">Submitted to Emerald
+                                    Publishing</span></p>
                         </div>
                     </div>
                 </div>
@@ -419,78 +581,115 @@
             <h3 class="text-3xl font-bold text-slate-900 mb-8 flex items-center gap-4">
                 <span class="w-8 h-1 bg-brand rounded-full"></span> Licenses & Certifications
             </h3>
-            
+
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
                 <!-- Cert 1 -->
-                <div class="clean-card p-6 flex flex-col justify-between hover:-translate-y-1 transition-transform border-l-4 border-l-brand">
+                <div
+                    class="clean-card p-6 flex flex-col justify-between hover:-translate-y-1 transition-transform border-l-4 border-l-brand">
                     <div>
-                        <h4 class="font-bold text-slate-900 leading-tight mb-2">Professional Development Skills for the Digital Age</h4>
-                        <div class="text-brand text-[10px] font-bold uppercase tracking-wider mb-3">ALX Africa <span class="text-slate-400 font-normal normal-case ml-1">| Sep 2024</span></div>
-                        <p class="text-slate-600 text-sm leading-relaxed">Enhanced digital literacy and critical soft skills including communication, problem-solving, and leadership.</p>
+                        <h4 class="font-bold text-slate-900 leading-tight mb-2">Professional Development Skills for the
+                            Digital Age</h4>
+                        <div class="text-brand text-[10px] font-bold uppercase tracking-wider mb-3">ALX Africa <span
+                                class="text-slate-400 font-normal normal-case ml-1">| Sep 2024</span></div>
+                        <p class="text-slate-600 text-sm leading-relaxed">Enhanced digital literacy and critical soft
+                            skills including communication, problem-solving, and leadership.</p>
                     </div>
                 </div>
                 <!-- Cert 2 -->
-                <div class="clean-card p-6 flex flex-col justify-between hover:-translate-y-1 transition-transform border-l-4 border-l-slate-400">
+                <div
+                    class="clean-card p-6 flex flex-col justify-between hover:-translate-y-1 transition-transform border-l-4 border-l-slate-400">
                     <div>
-                        <h4 class="font-bold text-slate-900 leading-tight mb-2">Project Management for Beginners to Intermediate</h4>
-                        <div class="text-brand text-[10px] font-bold uppercase tracking-wider mb-3">Udemy <span class="text-slate-400 font-normal normal-case ml-1">| Aug 2024</span></div>
-                        <p class="text-slate-600 text-sm leading-relaxed">Mastered project planning methodologies and management tools including Gantt charts, Trello, and Jira.</p>
+                        <h4 class="font-bold text-slate-900 leading-tight mb-2">Project Management for Beginners to
+                            Intermediate</h4>
+                        <div class="text-brand text-[10px] font-bold uppercase tracking-wider mb-3">Udemy <span
+                                class="text-slate-400 font-normal normal-case ml-1">| Aug 2024</span></div>
+                        <p class="text-slate-600 text-sm leading-relaxed">Mastered project planning methodologies and
+                            management tools including Gantt charts, Trello, and Jira.</p>
                     </div>
                 </div>
                 <!-- Cert 3 -->
-                <div class="clean-card p-6 flex flex-col justify-between hover:-translate-y-1 transition-transform border-l-4 border-l-brand">
+                <div
+                    class="clean-card p-6 flex flex-col justify-between hover:-translate-y-1 transition-transform border-l-4 border-l-brand">
                     <div>
-                        <h4 class="font-bold text-slate-900 leading-tight mb-2">Agripreneurship: A Path to the Future</h4>
-                        <div class="text-brand text-[10px] font-bold uppercase tracking-wider mb-3">Young African Leadership Initiative <span class="text-slate-400 font-normal normal-case ml-1">| Aug 2024</span></div>
-                        <p class="text-slate-600 text-sm leading-relaxed">Certified in driving sustainable growth in agriculture to uplift communities, guided by top global executives.</p>
+                        <h4 class="font-bold text-slate-900 leading-tight mb-2">Agripreneurship: A Path to the Future
+                        </h4>
+                        <div class="text-brand text-[10px] font-bold uppercase tracking-wider mb-3">Young African
+                            Leadership Initiative <span class="text-slate-400 font-normal normal-case ml-1">| Aug
+                                2024</span></div>
+                        <p class="text-slate-600 text-sm leading-relaxed">Certified in driving sustainable growth in
+                            agriculture to uplift communities, guided by top global executives.</p>
                     </div>
                 </div>
                 <!-- Cert 4 -->
-                <div class="clean-card p-6 flex flex-col justify-between hover:-translate-y-1 transition-transform border-l-4 border-l-slate-400">
+                <div
+                    class="clean-card p-6 flex flex-col justify-between hover:-translate-y-1 transition-transform border-l-4 border-l-slate-400">
                     <div>
-                        <h4 class="font-bold text-slate-900 leading-tight mb-2">Developing, Mentoring & Supporting Youth Leadership</h4>
-                        <div class="text-brand text-[10px] font-bold uppercase tracking-wider mb-3">Young African Leadership Initiative <span class="text-slate-400 font-normal normal-case ml-1">| Aug 2024</span></div>
-                        <p class="text-slate-600 text-sm leading-relaxed">Equipped with servant leadership and project management insights to empower the next generation.</p>
+                        <h4 class="font-bold text-slate-900 leading-tight mb-2">Developing, Mentoring & Supporting Youth
+                            Leadership</h4>
+                        <div class="text-brand text-[10px] font-bold uppercase tracking-wider mb-3">Young African
+                            Leadership Initiative <span class="text-slate-400 font-normal normal-case ml-1">| Aug
+                                2024</span></div>
+                        <p class="text-slate-600 text-sm leading-relaxed">Equipped with servant leadership and project
+                            management insights to empower the next generation.</p>
                     </div>
                 </div>
                 <!-- Cert 5 -->
-                <div class="clean-card p-6 flex flex-col justify-between hover:-translate-y-1 transition-transform border-l-4 border-l-brand">
+                <div
+                    class="clean-card p-6 flex flex-col justify-between hover:-translate-y-1 transition-transform border-l-4 border-l-brand">
                     <div>
-                        <h4 class="font-bold text-slate-900 leading-tight mb-2">Auditing of Management Systems (ISO 19011:2018)</h4>
-                        <div class="text-brand text-[10px] font-bold uppercase tracking-wider mb-3">International Trade Centre <span class="text-slate-400 font-normal normal-case ml-1">| Feb 2023</span></div>
-                        <p class="text-slate-600 text-sm leading-relaxed">Certified to conduct effective audits and ensure strict corporate adherence to complex global standards.</p>
+                        <h4 class="font-bold text-slate-900 leading-tight mb-2">Auditing of Management Systems (ISO
+                            19011:2018)</h4>
+                        <div class="text-brand text-[10px] font-bold uppercase tracking-wider mb-3">International Trade
+                            Centre <span class="text-slate-400 font-normal normal-case ml-1">| Feb 2023</span></div>
+                        <p class="text-slate-600 text-sm leading-relaxed">Certified to conduct effective audits and
+                            ensure strict corporate adherence to complex global standards.</p>
                     </div>
                 </div>
                 <!-- Cert 6 -->
-                <div class="clean-card p-6 flex flex-col justify-between hover:-translate-y-1 transition-transform border-l-4 border-l-slate-400">
+                <div
+                    class="clean-card p-6 flex flex-col justify-between hover:-translate-y-1 transition-transform border-l-4 border-l-slate-400">
                     <div>
-                        <h4 class="font-bold text-slate-900 leading-tight mb-2">Food Safety Management Systems & HACCP (ISO 22000)</h4>
-                        <div class="text-brand text-[10px] font-bold uppercase tracking-wider mb-3">International Trade Centre <span class="text-slate-400 font-normal normal-case ml-1">| Sep 2022</span></div>
-                        <p class="text-slate-600 text-sm leading-relaxed">Advanced expertise in food safety management and HACCP principles under the Alliance for Product Quality in Africa.</p>
+                        <h4 class="font-bold text-slate-900 leading-tight mb-2">Food Safety Management Systems & HACCP
+                            (ISO 22000)</h4>
+                        <div class="text-brand text-[10px] font-bold uppercase tracking-wider mb-3">International Trade
+                            Centre <span class="text-slate-400 font-normal normal-case ml-1">| Sep 2022</span></div>
+                        <p class="text-slate-600 text-sm leading-relaxed">Advanced expertise in food safety management
+                            and HACCP principles under the Alliance for Product Quality in Africa.</p>
                     </div>
                 </div>
                 <!-- Cert 7 -->
-                <div class="clean-card p-6 flex flex-col justify-between hover:-translate-y-1 transition-transform border-l-4 border-l-brand">
+                <div
+                    class="clean-card p-6 flex flex-col justify-between hover:-translate-y-1 transition-transform border-l-4 border-l-brand">
                     <div>
                         <h4 class="font-bold text-slate-900 leading-tight mb-2">Food Safety Champions Course</h4>
-                        <div class="text-brand text-[10px] font-bold uppercase tracking-wider mb-3">TechnoServe <span class="text-slate-400 font-normal normal-case ml-1">| Jul 2022</span></div>
-                        <p class="text-slate-600 text-sm leading-relaxed">Intensive industry training optimizing food safety and quality expertise in partnership with AINFP and USAID.</p>
+                        <div class="text-brand text-[10px] font-bold uppercase tracking-wider mb-3">TechnoServe <span
+                                class="text-slate-400 font-normal normal-case ml-1">| Jul 2022</span></div>
+                        <p class="text-slate-600 text-sm leading-relaxed">Intensive industry training optimizing food
+                            safety and quality expertise in partnership with AINFP and USAID.</p>
                     </div>
                 </div>
                 <!-- Cert 8 -->
-                <div class="clean-card p-6 flex flex-col justify-between hover:-translate-y-1 transition-transform border-l-4 border-l-slate-400">
+                <div
+                    class="clean-card p-6 flex flex-col justify-between hover:-translate-y-1 transition-transform border-l-4 border-l-slate-400">
                     <div>
-                        <h4 class="font-bold text-slate-900 leading-tight mb-2">FSMS Development based on ES ISO 22000:2018</h4>
-                        <div class="text-brand text-[10px] font-bold uppercase tracking-wider mb-3">Institute of Ethiopian Standards <span class="text-slate-400 font-normal normal-case ml-1">| Apr 2022</span></div>
-                        <p class="text-slate-600 text-sm leading-relaxed">Certified capability to develop and implement highly effective food safety systems from the ground up.</p>
+                        <h4 class="font-bold text-slate-900 leading-tight mb-2">FSMS Development based on ES ISO
+                            22000:2018</h4>
+                        <div class="text-brand text-[10px] font-bold uppercase tracking-wider mb-3">Institute of
+                            Ethiopian Standards <span class="text-slate-400 font-normal normal-case ml-1">| Apr
+                                2022</span></div>
+                        <p class="text-slate-600 text-sm leading-relaxed">Certified capability to develop and implement
+                            highly effective food safety systems from the ground up.</p>
                     </div>
                 </div>
                 <!-- Cert 9 -->
-                <div class="clean-card p-6 flex flex-col justify-between hover:-translate-y-1 transition-transform border-l-4 border-l-brand">
+                <div
+                    class="clean-card p-6 flex flex-col justify-between hover:-translate-y-1 transition-transform border-l-4 border-l-brand">
                     <div>
                         <h4 class="font-bold text-slate-900 leading-tight mb-2">ISO 22000:2018 and HACCP FSMS</h4>
-                        <div class="text-brand text-[10px] font-bold uppercase tracking-wider mb-3">TE Consultancy <span class="text-slate-400 font-normal normal-case ml-1">| Aug 2021</span></div>
-                        <p class="text-slate-600 text-sm leading-relaxed">Foundational certification in hazard analysis and compliance auditing for global food safety protocols.</p>
+                        <div class="text-brand text-[10px] font-bold uppercase tracking-wider mb-3">TE Consultancy <span
+                                class="text-slate-400 font-normal normal-case ml-1">| Aug 2021</span></div>
+                        <p class="text-slate-600 text-sm leading-relaxed">Foundational certification in hazard analysis
+                            and compliance auditing for global food safety protocols.</p>
                     </div>
                 </div>
             </div>
@@ -501,34 +700,45 @@
             <h3 class="text-3xl font-bold text-slate-900 mb-8 flex items-center gap-4">
                 <span class="w-8 h-1 bg-brand rounded-full"></span> Social Impact
             </h3>
-            
+
             <div class="space-y-8 mb-12">
                 <div class="clean-card p-8 border-t-4 border-t-brand">
                     <h4 class="text-slate-900 text-2xl font-bold mb-1">Malaysian Red Crescent Society</h4>
-                    <p class="text-slate-600 font-semibold mb-6">Volunteer Member <span class="text-slate-400 text-sm ml-2">2025 - Present | Alor Setar, Malaysia</span></p>
+                    <p class="text-slate-600 font-semibold mb-6">Volunteer Member <span
+                            class="text-slate-400 text-sm ml-2">2025 - Present | Alor Setar, Malaysia</span></p>
                     <ul class="list-disc list-inside text-slate-600 leading-relaxed space-y-2">
-                        <li>Participated in emergency disaster relief and humanitarian support activities during flood situations in affected areas around Alor Setar.</li>
-                        <li>Supported community welfare and coordination activities during emergency response operations.</li>
-                        <li>Completed training programs related to emergency response, disaster preparedness, and community service.</li>
+                        <li>Participated in emergency disaster relief and humanitarian support activities during flood
+                            situations in affected areas around Alor Setar.</li>
+                        <li>Supported community welfare and coordination activities during emergency response
+                            operations.</li>
+                        <li>Completed training programs related to emergency response, disaster preparedness, and
+                            community service.</li>
                     </ul>
                 </div>
-                
+
                 <div class="clean-card p-8 border-t-4 border-t-slate-400">
                     <h4 class="text-slate-900 text-2xl font-bold mb-1">Ethiopian Red Cross Society</h4>
-                    <p class="text-slate-600 font-semibold mb-6">Student Volunteer (Health) <span class="text-slate-400 text-sm ml-2">Oct 2016 - Jul 2020 · 3 yrs 10 mos | Ethiopia</span></p>
+                    <p class="text-slate-600 font-semibold mb-6">Student Volunteer (Health) <span
+                            class="text-slate-400 text-sm ml-2">Oct 2016 - Jul 2020 · 3 yrs 10 mos | Ethiopia</span></p>
                     <ul class="list-disc list-inside text-slate-600 leading-relaxed space-y-2">
-                        <li>Dedicated nearly four years to supporting community health initiatives and emergency response efforts.</li>
-                        <li>Assisted in local health campaigns and provided operational support for community welfare programs.</li>
+                        <li>Dedicated nearly four years to supporting community health initiatives and emergency
+                            response efforts.</li>
+                        <li>Assisted in local health campaigns and provided operational support for community welfare
+                            programs.</li>
                     </ul>
                 </div>
-                
+
                 <div class="clean-card p-8 border-t-4 border-t-brand">
                     <h4 class="text-slate-900 text-2xl font-bold mb-1">Dodola Youth Association</h4>
-                    <p class="text-slate-600 font-semibold mb-6">Vice President <span class="text-slate-400 text-sm ml-2">Dodola, Ethiopia</span></p>
+                    <p class="text-slate-600 font-semibold mb-6">Vice President <span
+                            class="text-slate-400 text-sm ml-2">Dodola, Ethiopia</span></p>
                     <ul class="list-disc list-inside text-slate-600 leading-relaxed space-y-2">
-                        <li>Served as Vice President, organizing critical community charity initiatives dedicated to uplifting the most marginalized populations.</li>
-                        <li>Spearheaded extensive support programs to consistently provide food, essential school materials, and clothing to local orphans.</li>
-                        <li>Led targeted outreach and welfare efforts to identify and deliver direct aid to elderly individuals who were unable to work or isolated at home.</li>
+                        <li>Served as Vice President, organizing critical community charity initiatives dedicated to
+                            uplifting the most marginalized populations.</li>
+                        <li>Spearheaded extensive support programs to consistently provide food, essential school
+                            materials, and clothing to local orphans.</li>
+                        <li>Led targeted outreach and welfare efforts to identify and deliver direct aid to elderly
+                            individuals who were unable to work or isolated at home.</li>
                     </ul>
                 </div>
             </div>
@@ -536,42 +746,62 @@
             <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
                 <!-- Image 1 -->
                 <div class="block relative img-container overflow-hidden rounded-2xl group/img shadow-md">
-                    <img src="volunteer-1.jpg" alt="Malaysian Red Crescent" class="w-full h-[300px] object-cover transition-transform duration-700 transform group-hover/img:scale-105" oncontextmenu="return false;" draggable="false">
-                    <div class="absolute inset-0 bg-gradient-to-t from-slate-900/90 via-slate-900/20 to-transparent opacity-80 group-hover/img:opacity-100 transition-opacity"></div>
+                    <img src="volunteer-1.jpg" alt="Malaysian Red Crescent"
+                        class="w-full h-[300px] object-cover transition-transform duration-700 transform group-hover/img:scale-105"
+                        oncontextmenu="return false;" draggable="false">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-slate-900/90 via-slate-900/20 to-transparent opacity-80 group-hover/img:opacity-100 transition-opacity">
+                    </div>
                     <div class="absolute bottom-0 left-0 right-0 p-8 z-20">
                         <p class="text-white font-bold text-xl mb-2">Red Crescent Event</p>
                     </div>
                 </div>
                 <!-- Image 2 -->
                 <div class="block relative img-container overflow-hidden rounded-2xl group/img shadow-md">
-                    <img src="volunteer-2.jpg" alt="Volunteer Duty" class="w-full h-[300px] object-cover transition-transform duration-700 transform group-hover/img:scale-105" oncontextmenu="return false;" draggable="false">
-                    <div class="absolute inset-0 bg-gradient-to-t from-slate-900/90 via-slate-900/20 to-transparent opacity-80 group-hover/img:opacity-100 transition-opacity"></div>
+                    <img src="volunteer-2.jpg" alt="Volunteer Duty"
+                        class="w-full h-[300px] object-cover transition-transform duration-700 transform group-hover/img:scale-105"
+                        oncontextmenu="return false;" draggable="false">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-slate-900/90 via-slate-900/20 to-transparent opacity-80 group-hover/img:opacity-100 transition-opacity">
+                    </div>
                     <div class="absolute bottom-0 left-0 right-0 p-8 z-20">
                         <p class="text-white font-bold text-xl mb-2">Volunteer Duty</p>
                     </div>
                 </div>
             </div>
-            
-             <!-- INTERNSHIP CTA -->
-        <section class="max-w-5xl mx-auto px-6 py-12 fade-in">
-            <div class="bg-gradient-to-br from-brand to-brandDark rounded-3xl p-10 md:p-14 text-center text-white shadow-2xl relative overflow-hidden group transform hover:-translate-y-1 transition-all duration-300 cursor-pointer" onclick="document.getElementById('contact').scrollIntoView({behavior: 'smooth'})">
+        </section>
+
+        <!-- INTERNSHIP CTA -->
+        <section class="py-12 fade-in">
+            <div class="bg-gradient-to-br from-brand to-brandDark rounded-3xl p-10 md:p-14 text-center text-white shadow-2xl relative overflow-hidden group transform hover:-translate-y-1 transition-all duration-300 cursor-pointer"
+                onclick="document.getElementById('contact').scrollIntoView({behavior: 'smooth'})">
                 <!-- Decorative background circles -->
-                <div class="absolute -top-24 -right-24 w-64 h-64 bg-white opacity-5 rounded-full blur-3xl group-hover:scale-150 transition-transform duration-700"></div>
-                <div class="absolute -bottom-24 -left-24 w-64 h-64 bg-white opacity-5 rounded-full blur-3xl group-hover:scale-150 transition-transform duration-700"></div>
-                
-                <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/20 border border-white/30 text-sm font-bold tracking-widest text-white mb-6 uppercase backdrop-blur-sm">
-                    <span class="w-2.5 h-2.5 rounded-full bg-green-400 animate-pulse shadow-[0_0_8px_rgba(74,222,128,0.8)]"></span>
+                <div
+                    class="absolute -top-24 -right-24 w-64 h-64 bg-white opacity-5 rounded-full blur-3xl group-hover:scale-150 transition-transform duration-700">
+                </div>
+                <div
+                    class="absolute -bottom-24 -left-24 w-64 h-64 bg-white opacity-5 rounded-full blur-3xl group-hover:scale-150 transition-transform duration-700">
+                </div>
+
+                <div
+                    class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/20 border border-white/30 text-sm font-bold tracking-widest text-white mb-6 uppercase backdrop-blur-sm">
+                    <span
+                        class="w-2.5 h-2.5 rounded-full bg-green-400 animate-pulse shadow-[0_0_8px_rgba(74,222,128,0.8)]"></span>
                     Ready For Internship
                 </div>
-                <h3 class="text-3xl md:text-5xl font-black mb-6 tracking-tight leading-tight">Looking for a Driven <br> Business Strategist?</h3>
+                <h3 class="text-3xl md:text-5xl font-black mb-6 tracking-tight leading-tight">Looking for a Driven <br>
+                    Business Strategist?</h3>
                 <p class="text-white/90 text-lg max-w-2xl mx-auto mb-8 leading-relaxed font-medium">
-                    I am actively seeking an internship opportunity to apply my expertise in strategy, operations, and analytics. I am targeting roles in the following domains:
+                    I am actively seeking an internship opportunity to apply my expertise in strategy, operations, and
+                    analytics. I am targeting roles in the following domains:
                 </p>
-                
+
                 <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-left max-w-5xl mx-auto mb-10 z-10 relative">
                     <!-- Marketing -->
-                    <div class="bg-white/10 rounded-xl p-6 backdrop-blur-md border border-white/20 hover:bg-white/20 transition-colors">
-                        <h4 class="font-bold text-white mb-4 text-xs uppercase tracking-widest opacity-90">1. Marketing & Strategy</h4>
+                    <div
+                        class="bg-white/10 rounded-xl p-6 backdrop-blur-md border border-white/20 hover:bg-white/20 transition-colors">
+                        <h4 class="font-bold text-white mb-4 text-xs uppercase tracking-widest opacity-90">1. Marketing
+                            & Strategy</h4>
                         <ul class="text-white text-sm space-y-3 font-semibold">
                             <li>• Digital Marketing Intern</li>
                             <li>• Market Research Analyst Intern</li>
@@ -579,8 +809,10 @@
                         </ul>
                     </div>
                     <!-- Operations -->
-                    <div class="bg-white/10 rounded-xl p-6 backdrop-blur-md border border-white/20 hover:bg-white/20 transition-colors">
-                        <h4 class="font-bold text-white mb-4 text-xs uppercase tracking-widest opacity-90">2. Operations & Supply</h4>
+                    <div
+                        class="bg-white/10 rounded-xl p-6 backdrop-blur-md border border-white/20 hover:bg-white/20 transition-colors">
+                        <h4 class="font-bold text-white mb-4 text-xs uppercase tracking-widest opacity-90">2. Operations
+                            & Supply</h4>
                         <ul class="text-white text-sm space-y-3 font-semibold">
                             <li>• Operations Management Intern</li>
                             <li>• Supply Chain / Logistics Intern</li>
@@ -588,24 +820,30 @@
                         </ul>
                     </div>
                     <!-- BD & Sales -->
-                    <div class="bg-white/10 rounded-xl p-6 backdrop-blur-md border border-white/20 hover:bg-white/20 transition-colors">
-                        <h4 class="font-bold text-white mb-4 text-xs uppercase tracking-widest opacity-90">3. Biz Dev & Sales</h4>
+                    <div
+                        class="bg-white/10 rounded-xl p-6 backdrop-blur-md border border-white/20 hover:bg-white/20 transition-colors">
+                        <h4 class="font-bold text-white mb-4 text-xs uppercase tracking-widest opacity-90">3. Biz Dev &
+                            Sales</h4>
                         <ul class="text-white text-sm space-y-3 font-semibold">
                             <li>• Business Development Intern</li>
                             <li>• Sales Operations Intern</li>
                         </ul>
                     </div>
                     <!-- Corp Strategy -->
-                    <div class="bg-white/10 rounded-xl p-6 backdrop-blur-md border border-white/20 hover:bg-white/20 transition-colors md:col-span-1">
-                        <h4 class="font-bold text-white mb-4 text-xs uppercase tracking-widest opacity-90">4. Corporate Strategy</h4>
+                    <div
+                        class="bg-white/10 rounded-xl p-6 backdrop-blur-md border border-white/20 hover:bg-white/20 transition-colors md:col-span-1">
+                        <h4 class="font-bold text-white mb-4 text-xs uppercase tracking-widest opacity-90">4. Corporate
+                            Strategy</h4>
                         <ul class="text-white text-sm space-y-3 font-semibold">
                             <li>• Founder's Associate / Startup</li>
                             <li>• Management Consulting Intern</li>
                         </ul>
                     </div>
                     <!-- Finance -->
-                    <div class="bg-white/10 rounded-xl p-6 backdrop-blur-md border border-white/20 hover:bg-white/20 transition-colors md:col-span-2">
-                        <h4 class="font-bold text-white mb-4 text-xs uppercase tracking-widest opacity-90">5. Finance & Accounting</h4>
+                    <div
+                        class="bg-white/10 rounded-xl p-6 backdrop-blur-md border border-white/20 hover:bg-white/20 transition-colors md:col-span-2">
+                        <h4 class="font-bold text-white mb-4 text-xs uppercase tracking-widest opacity-90">5. Finance &
+                            Accounting</h4>
                         <ul class="text-white text-sm space-y-3 font-semibold md:flex md:space-y-0 md:space-x-8">
                             <li>• Financial Analyst Intern</li>
                             <li>• Corporate Accounting Intern</li>
@@ -613,14 +851,18 @@
                     </div>
                 </div>
 
-                <div class="inline-flex items-center gap-3 bg-white text-brand px-8 py-4 rounded-full font-bold text-lg shadow-lg group-hover:shadow-xl group-hover:scale-105 transition-all z-10 relative">
+                <div
+                    class="inline-flex items-center gap-3 bg-white text-brand px-8 py-4 rounded-full font-bold text-lg shadow-lg group-hover:shadow-xl group-hover:scale-105 transition-all z-10 relative">
                     Hire Me as an Intern
-                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 group-hover:translate-x-1 transition-transform" viewBox="0 0 20 20" fill="currentColor">
-                        <path fill-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" clip-rule="evenodd" />
+                    <svg xmlns="http://www.w3.org/2000/svg"
+                        class="h-5 w-5 group-hover:translate-x-1 transition-transform" viewBox="0 0 20 20"
+                        fill="currentColor">
+                        <path fill-rule="evenodd"
+                            d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z"
+                            clip-rule="evenodd" />
                     </svg>
                 </div>
             </div>
-        </section>
         </section>
 
         <!-- Contact Section -->
@@ -630,10 +872,12 @@
                 +60 11-3720 9856 • robaleabdi@gmail.com • Alor Setar, Kedah, Malaysia
             </p>
             <div class="flex justify-center gap-6">
-                <a href="mailto:robaleabdi@gmail.com" target="_blank" rel="noopener noreferrer" class="inline-block px-12 py-4 rounded-full bg-brand text-white font-bold hover:bg-brandDark shadow-md hover:shadow-lg transition-all transform hover:-translate-y-0.5">
+                <a href="mailto:robaleabdi@gmail.com" target="_blank" rel="noopener noreferrer"
+                    class="inline-block px-12 py-4 rounded-full bg-brand text-white font-bold hover:bg-brandDark shadow-md hover:shadow-lg transition-all transform hover:-translate-y-0.5">
                     Email Me
                 </a>
-                <a href="https://linkedin.com/in/robale-abdi-225434219" target="_blank" rel="noopener noreferrer" class="inline-block px-12 py-4 rounded-full bg-white border border-slate-300 text-slate-700 font-bold hover:text-brand hover:border-brand shadow-sm hover:shadow transition-all transform hover:-translate-y-0.5">
+                <a href="https://linkedin.com/in/robale-abdi-225434219" target="_blank" rel="noopener noreferrer"
+                    class="inline-block px-12 py-4 rounded-full bg-white border border-slate-300 text-slate-700 font-bold hover:text-brand hover:border-brand shadow-sm hover:shadow transition-all transform hover:-translate-y-0.5">
                     LinkedIn
                 </a>
             </div>
@@ -643,13 +887,15 @@
 
     <!-- Footer & Bottom Navigation -->
     <footer class="bg-slate-900 text-slate-400 py-12 border-t border-slate-800 relative z-10">
-        <div class="max-w-6xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-8 text-center md:text-left">
+        <div
+            class="max-w-6xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-8 text-center md:text-left">
             <div class="font-black text-2xl text-white tracking-tighter cursor-pointer" onclick="window.scrollTo(0,0)">
                 Robale<span class="text-brand">.</span>
             </div>
-            
+
             <nav>
-                <ul class="flex flex-wrap justify-center md:justify-end gap-x-8 gap-y-4 text-[12px] uppercase tracking-widest font-bold text-slate-400">
+                <ul
+                    class="flex flex-wrap justify-center md:justify-end gap-x-8 gap-y-4 text-[12px] uppercase tracking-widest font-bold text-slate-400">
                     <li><a href="#hero" class="hover:text-white transition-colors">Top</a></li>
                     <li><a href="#about" class="hover:text-white transition-colors">About</a></li>
                     <li><a href="#experience" class="hover:text-white transition-colors">Experience</a></li>
@@ -657,7 +903,7 @@
                     <li><a href="#community" class="hover:text-white transition-colors">Impact</a></li>
                 </ul>
             </nav>
-            
+
             <div class="text-xs font-semibold text-slate-500 tracking-wider uppercase">
                 &copy; 2026 Robale Haji Abdi. All Rights Reserved.
             </div>
@@ -671,7 +917,7 @@
                 event.preventDefault();
             }
         });
-        
+
         // Prevent drag-and-drop on all images
         document.addEventListener('dragstart', event => {
             if (event.target.tagName === 'IMG') {
@@ -681,4 +927,5 @@
     </script>
     <script src="main.js"></script>
 </body>
+
 </html>
